@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d36">
+<title>ENGLISH JOURNEY</title>
+<style>
+:root{--navy:#101d36;--navy2:#1b2b49;--gold:#c6a15b;--bg:#f3f5f8;--ink:#20283a;--muted:#738096;--line:#e7eaf0;--white:#fff;--green:#25845e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer;border:0}
+.layout{min-height:100vh}.side{position:fixed;right:0;top:0;bottom:0;width:255px;background:var(--navy);color:white;padding:22px 15px;overflow:auto;z-index:5}
+.brand{display:flex;align-items:center;gap:11px;padding:4px 8px 24px;border-bottom:1px solid #34415a}.logo{width:43px;height:43px;border-radius:13px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:22px;font-weight:bold}.brand b{display:block;letter-spacing:1px;font-size:15px}.brand small{color:#c6cedb}
+.navtitle{font-size:11px;color:#9ba8bd;margin:23px 10px 9px}.nav button{width:100%;text-align:right;background:transparent;color:#dbe2ed;padding:12px;border-radius:10px;margin:2px 0}.nav button:hover,.nav button.active{background:#293a5a;color:#fff}.nav button span{display:inline-block;width:28px;color:var(--gold)}
+.main{margin-right:255px;padding:26px 32px;max-width:1500px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.welcome small{color:var(--muted)}h1{font-size:25px;margin:5px 0}.level{background:#fff;border:1px solid var(--line);padding:9px 14px;border-radius:20px;color:var(--navy);font-size:13px}
+.hero{background:linear-gradient(115deg,#101d36,#263b60);color:white;border-radius:20px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:0 10px 25px #17274418}.hero h2{font-size:25px;margin:0 0 10px}.hero p{color:#d4dbea;line-height:1.8;margin:0;max-width:650px}.hero .gold{color:#e4c27f}.btn{padding:11px 17px;border-radius:10px;background:var(--gold);color:#17233a;font-weight:bold}.btn.secondary{background:#edf0f5;color:var(--navy);border:1px solid var(--line)}.btn.dark{background:var(--navy);color:white}.btn:disabled{opacity:.45;cursor:not-allowed}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:20px 0}.stat,.panel,.module{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}.stat small,.muted{color:var(--muted)}.stat strong{display:block;font-size:26px;margin:9px 0 2px;color:var(--navy)}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px}.sectionhead h2{font-size:19px;margin:0}.modules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.module{cursor:pointer;transition:.15s}.module:hover{transform:translateY(-2px);border-color:#d4bd91}.module .ico{font-size:24px}.module h3{font-size:16px;margin:10px 0 6px}.module p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+.content{display:none}.content.active{display:block}.panel{margin-top:14px}.panel h3{margin:0 0 12px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.conversation{background:#f7f8fa;border:1px solid var(--line);padding:15px;border-radius:13px;margin:10px 0;direction:ltr;text-align:left}.conversation .en{font-size:18px;font-weight:bold}.conversation .ar{direction:rtl;text-align:right;color:var(--muted);font-size:13px;margin-top:6px}.prompt{font-size:21px;direction:ltr;text-align:left;margin:15px 0}.answer{width:100%;padding:13px;border:1px solid #d9dee7;border-radius:10px;direction:ltr;text-align:left;margin:8px 0}.feedback{padding:12px;border-radius:10px;background:#f3f6f4;margin-top:10px;line-height:1.8}.word{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.word:last-child{border:0}.word b{direction:ltr}.tag{font-size:11px;background:#f5eddf;color:#795d2d;padding:5px 8px;border-radius:20px}
+.progress{height:9px;background:#edf0f4;border-radius:10px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:var(--gold);width:0}.note{font-size:13px;line-height:1.8;color:var(--muted)}.notice{background:#fff8e9;border:1px solid #f0dfbd;padding:13px;border-radius:12px;line-height:1.8;font-size:13px}
+.footer{margin:35px 0 10px;text-align:center;color:#9aa3b1;font-size:11px}
+@media(max-width:900px){.side{width:75px;padding:16px 8px}.brand{justify-content:center;padding:5px 0 20px}.brandtext,.navtitle,.nav button .label{display:none}.nav button{text-align:center;padding:13px 5px}.nav button span{width:auto;font-size:19px}.main{margin-right:75px;padding:20px 16px}.modules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.main{padding:15px 12px}.top{align-items:flex-start}.hero{padding:20px;display:block}.hero .btn{margin-top:15px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat{padding:13px}.stat strong{font-size:21px}.modules{grid-template-columns:1fr 1fr;gap:9px}.module{padding:13px}.module h3{font-size:14px}.sectionhead{margin-top:20px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="side">
+ <div class="brand"><div class="logo">E</div><div class="brandtext"><b>ENGLISH JOURNEY</b><small>Learn • Speak • Grow</small></div></div>
+ <div class="navtitle">القائمة الرئيسية</div>
+ <nav class="nav">
+  <button class="active" data-page="home"><span>⌂</span><span class="label">الرئيسية</span></button>
+  <button data-page="speaking"><span>🎙</span><span class="label">أكاديمية المحادثة</span></button>
+  <button data-page="listening"><span>🎧</span><span class="label">أكاديمية الاستماع</span></button>
+  <button data-page="vocabulary"><span>📚</span><span class="label">بنك المفردات</span></button>
+  <button data-page="grammar"><span>✍</span><span class="label">مختبر القواعد</span></button>
+  <button data-page="institute"><span>🏫</span><span class="label">دروس المعهد</span></button>
+  <button data-page="tutor"><span>👩‍🏫</span><span class="label">درس المدرّسة</span></button>
+  <button data-page="progress"><span>📈</span><span class="label">متابعة التقدم</span></button>
+ </nav>
+</aside>
+<main class="main">
+ <header class="top"><div class="welcome"><small>مرحباً بك في رحلتك التعليمية</small><h1 id="pageTitle">أهلاً مهند، لنبدأ التقدم اليوم</h1></div><div class="level">المستوى الحالي: A1</div></header>
+
+ <section id="home" class="content active">
+  <div class="hero"><div><h2>Small steps. <span class="gold">Big progress.</span></h2><p>تدرّب كل يوم، ابنِ جملك خطوة بخطوة، واستخدم الإنجليزية في مواقف الحياة الحقيقية. هدفنا أن تفهم السؤال وتجيب بثقة، لا أن تحفظ حواراً فقط.</p></div><button class="btn" onclick="showPage('speaking')">ابدأ تدريب المحادثة ←</button></div>
+  <div class="grid">
+   <div class="stat"><small>المستوى</small><strong>A1</strong><small>المسار التأسيسي</small></div>
+   <div class="stat"><small>كلمات محفوظة</small><strong id="wordCount">8</strong><small>يمكنك إضافة كلماتك</small></div>
+   <div class="stat"><small>جلسات التدريب</small><strong id="sessionCount">0</strong><small>على هذا الجهاز</small></div>
+  </div>
+  <div class="sectionhead"><h2>مسارات التعلم</h2><span class="muted">اختر قسماً للبدء</span></div>
+  <div class="modules">
+   <div class="module" onclick="showPage('speaking')"><div class="ico">🎙️</div><h3>Speaking Academy</h3><p>تدرب على مواقف يومية، وأجب بصوتك أو بالكتابة.</p></div>
+   <div class="module" onclick="showPage('listening')"><div class="ico">🎧</div><h3>Listening Academy</h3><p>استمع إلى قصة قصيرة ثم اختبر فهمك.</p></div>
+   <div class="module" onclick="showPage('vocabulary')"><div class="ico">📚</div><h3>Vocabulary Bank</h3><p>اجمع مفردات المعهد وراجعها في جمل.</p></div>
+   <div class="module" onclick="showPage('grammar')"><div class="ico">✍️</div><h3>Grammar Lab</h3><p>تدرب على تكوين جمل بسيطة وصحيحة.</p></div>
+   <div class="module" onclick="showPage('institute')"><div class="ico">🏫</div><h3>Institute Lessons</h3><p>سجل ما درسته في المعهد دون تشتيت.</p></div>
+   <div class="module" onclick="showPage('tutor')"><div class="ico">👩‍🏫</div><h3>Private Tutor</h3><p>أضف قصة وأسئلة درس المدرّسة اليومي.</p></div>
+  </div>
+  <div class="notice" style="margin-top:17px"><b>مبدأ رحلتنا:</b> نبدأ من الدروس والمفردات التي درستها فعلياً، ثم نستخدمها في الاستماع والمحادثة والمراجعة. لا نكدّس كلمات عشوائية.</div>
+ </section>
+
+ <section id="speaking" class="content">
+  <div class="panel"><div class="sectionhead"><h2>🎙️ Speaking Academy</h2><span class="tag">A1 • Real-life English</span></div>
+   <p class="note">الموقف التدريبي: في المقهى – At the Café. استمع للسؤال، ثم أجب بالإنجليزية. يمكنك كتابة إجابتك أو استخدام الميكروفون إذا كان متاحاً في متصفحك.</p>
+   <div class="conversation"><div class="en" id="coachLine">Hello! What would you like?</div><div class="ar" id="coachArabic">مرحباً! ماذا تريد أن تطلب؟</div></div>
+   <div class="row"><button class="btn" onclick="speakCurrent()">🔊 استمع للسؤال</button><button class="btn secondary" onclick="nextPrompt()">السؤال التالي</button></div>
+   <div class="prompt" id="promptHint">Your turn: What would you like?</div>
+   <input class="answer" id="spokenAnswer" placeholder="Type your answer in English..." autocomplete="off">
+   <div class="row"><button class="btn dark" onclick="checkAnswer()">تحقق من إجابتي</button><button class="btn secondary" id="micBtn" onclick="startMic()">🎤 أجب بالصوت</button></div>
+   <div id="answerFeedback" class="feedback" style="display:none"></div>
+   <p class="note" id="speechSupport"></p>
+  </div>
+  <div class="panel"><h3>عبارات تساعدك عندما لا تفهم</h3>
+   <div class="word"><span><b>Could you repeat, please?</b><br><small class="muted">هل يمكنك الإعادة من فضلك؟</small></span><button class="btn secondary" onclick="say('Could you repeat, please?')">🔊</button></div>
+   <div class="word"><span><b>Can you speak slowly?</b><br><small class="muted">هل يمكنك التحدث ببطء؟</small></span><button class="btn secondary" onclick="say('Can you speak slowly?')">🔊</button></div>
+   <div class="word"><span><b>I don't understand.</b><br><small class="muted">أنا لا أفهم.</small></span><button class="btn secondary" onclick="say(\"I don't understand.\")">🔊</button></div>
+  </div>
+  <div class="notice">نصيحة اليوم: لا تنتظر أن تصبح جملتك مثالية. ابدأ بجملة قصيرة، استمع للتصحيح، ثم أعد قول الجملة الصحيحة بصوتك.</div>
+ </section>
+
+ <section id="listening" class="content">
+  <div class="panel"><h2>🎧 Listening Academy</h2><p class="note">قصة أصلية قصيرة مناسبة للمستوى A1. استمع أولاً، ثم أجب عن أسئلة الفهم.</p>
+   <div class="conversation"><div class="en" style="line-height:1.8">Tom goes to a small café. He wants a cup of tea and a sandwich. The café is busy, but the waiter is friendly. Tom says, “Can I have a tea, please?” He pays and sits near the window.</div><div class="ar">يذهب توم إلى مقهى صغير. يريد كوباً من الشاي وشطيرة. المقهى مزدحم، لكن النادل ودود. يقول توم: هل يمكنني الحصول على شاي من فضلك؟ يدفع ويجلس قرب النافذة.</div></div>
+   <div class="row"><button class="btn" onclick="say('Tom goes to a small café. He wants a cup of tea and a sandwich. The café is busy, but the waiter is friendly. Tom says, Can I have a tea, please? He pays and sits near the window.')">🔊 استمع للقصة</button><button class="btn secondary" onclick="document.getElementById('storyText').style.display='block'">إظهار النص</button></div>
+   <div id="storyText" style="display:none" class="feedback">استمع مرة أخرى وحاول أن تلتقط الفكرة العامة قبل قراءة النص.</div>
+   <h3 style="margin-top:22px">اختبر فهمك</h3><p>Where does Tom go?</p><div class="row"><button class="btn secondary" onclick="listenAnswer(false)">To a school</button><button class="btn secondary" onclick="listenAnswer(true)">To a café</button><button class="btn secondary" onclick="listenAnswer(false)">To a bank</button></div><div id="listenFeedback" class="feedback" style="display:none"></div>
+  </div>
+ </section>
+
+ <section id="vocabulary" class="content">
+  <div class="panel"><h2>📚 Vocabulary Bank</h2><p class="note">هذه مفردات تأسيسية تجريبية. أضف كلمات المعهد الفعلية ليصبح البنك مطابقاً لما يدرسه مهند.</p>
+   <div id="words"></div>
+   <h3 style="margin-top:20px">أضف كلمة من المعهد</h3><div class="row"><input id="newWord" class="answer" style="flex:1;min-width:120px" placeholder="English word"><input id="newMeaning" class="answer" style="flex:1;min-width:120px;direction:rtl" placeholder="المعنى بالعربية"><button class="btn" onclick="addWord()">إضافة</button></div>
+  </div>
+ </section>
+
+ <section id="grammar" class="content">
+  <div class="panel"><h2>✍️ Grammar Lab</h2><span class="tag">Verb to be • A1</span><h3 style="margin-top:18px">اختر الكلمة الصحيحة</h3><p class="prompt">I ___ a student.</p><div class="row"><button class="btn secondary" onclick="grammarAnswer('am')">am</button><button class="btn secondary" onclick="grammarAnswer('is')">is</button><button class="btn secondary" onclick="grammarAnswer('are')">are</button></div><div id="grammarFeedback" class="feedback" style="display:none"></div><p class="note">تذكّر: نستخدم am مع I، وis مع he/she/it، وare مع you/we/they.</p></div>
+ </section>
+
+ <section id="institute" class="content">
+  <div class="panel"><h2>🏫 Institute Lessons</h2><p class="note">سجل موضوع درس المعهد ومفرداته. ستُستخدم هذه البيانات لاحقاً لبناء قصص وتمارين مترابطة.</p>
+   <label>عنوان الدرس</label><input class="answer" id="lessonTitle" placeholder="مثال: Unit 2 – Can You Help Me?">
+   <label>المفردات أو الجمل التي تعلمتها</label><textarea class="answer" id="lessonWords" rows="5" placeholder="اكتب كل كلمة أو جملة في سطر"></textarea>
+   <button class="btn" onclick="saveLesson()">حفظ الدرس على هذا الجهاز</button><div id="lessonSaved" class="feedback" style="display:none"></div>
+  </div>
+ </section>
+
+ <section id="tutor" class="content">
+  <div class="panel"><h2>👩‍🏫 Private Tutor – درس المدرّسة اليومي</h2><p class="note">أدخل قصة المدرّسة وأسئلتها. احتفظ بالمادة هنا لتعود إليها أثناء المراجعة.</p>
+   <label>عنوان القصة</label><input class="answer" id="tutorTitle" placeholder="عنوان درس اليوم">
+   <label>القصة أو محتوى الدرس</label><textarea class="answer" id="tutorStory" rows="6" placeholder="الصق النص أو ملخص الدرس هنا"></textarea>
+   <label>أسئلة المدرّسة</label><textarea class="answer" id="tutorQuestions" rows="4" placeholder="اكتب الأسئلة، كل سؤال في سطر"></textarea>
+   <button class="btn" onclick="saveTutor()">حفظ درس المدرّسة</button><div id="tutorSaved" class="feedback" style="display:none"></div>
+  </div>
+ </section>
+
+ <section id="progress" class="content">
+  <div class="panel"><h2>📈 متابعة التقدم</h2><p class="note">المؤشرات التالية تسجل نشاط هذه النسخة التجريبية على نفس الجهاز فقط، ولا تمثل تقييماً لغوياً شاملاً.</p>
+   <p>جلسات المحادثة المسجلة</p><h2 id="progressSessions">0</h2><div class="progress"><i id="progressBar"></i></div><p id="progressMessage" class="muted">ابدأ أول تدريب لتسجيل تقدمك.</p>
+   <h3>تذكير تعليمي</h3><p>الإتقان يعني أن تستخدم الكلمة في جملة جديدة وتفهمها عندما تسمعها، وليس أن تتعرف على معناها فقط.</p>
+  </div>
+ </section>
+ <div class="footer">ENGLISH JOURNEY • Prototype 1.0 • بياناتك التجريبية تحفظ محلياً في هذا المتصفح</div>
+</main></div>
+<script>
+const pages={home:'أهلاً مهند، لنبدأ التقدم اليوم',speaking:'أكاديمية المحادثة',listening:'أكاديمية الاستماع',vocabulary:'بنك المفردات',grammar:'مختبر القواعد',institute:'دروس المعهد',tutor:'درس المدرّسة اليومي',progress:'متابعة التقدم'};
+function showPage(id){document.querySelectorAll('.content').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===id));document.getElementById('pageTitle').textContent=pages[id];window.scrollTo(0,0)}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+const prompts=[
+ {en:'Hello! What would you like?',ar:'مرحباً! ماذا تريد أن تطلب؟',hint:'Can I have a coffee, please?',keys:['coffee','tea','water','juice']},
+ {en:'Would you like it hot or cold?',ar:'هل تريده ساخناً أم بارداً؟',hint:'Hot, please.',keys:['hot','cold']},
+ {en:'What size would you like?',ar:'ما الحجم الذي تريده؟',hint:'A small, please.',keys:['small','large','medium']},
+ {en:'Anything else?',ar:'هل تريد شيئاً آخر؟',hint:'No, thank you.',keys:['no','thank']},
+ {en:'How much is it?',ar:'كم السعر؟',hint:'How much is it?',keys:['how much']}
+];let p=0;
+function updatePrompt(){document.getElementById('coachLine').textContent=prompts[p].en;document.getElementById('coachArabic').textContent=prompts[p].ar;document.getElementById('promptHint').textContent='Your turn: '+prompts[p].en;document.getElementById('spokenAnswer').value='';document.getElementById('answerFeedback').style.display='none'}
+function say(t){if(!('speechSynthesis'in window)){alert('ميزة النطق غير مدعومة في هذا المتصفح.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}
+function speakCurrent(){say(prompts[p].en)}
+function nextPrompt(){p=(p+1)%prompts.length;updatePrompt()}
+function checkAnswer(){let a=document.getElementById('spokenAnswer').value.trim().toLowerCase();let f=document.getElementById('answerFeedback');if(!a){f.textContent='اكتب إجابتك أولاً أو استخدم زر الميكروفون.'}else if(prompts[p].keys.some(k=>a.includes(k))){f.innerHTML='أحسنت! إجابتك تحتوي على معنى مناسب. <br><b>نموذج مقترح:</b> '+prompts[p].hint+'<br>استمع للنموذج ثم أعد قوله بصوتك.';say(prompts[p].hint);incrementSession()}else{f.innerHTML='محاولة جيدة. جرّب إجابة قصيرة. <br><b>نموذج مساعد:</b> '+prompts[p].hint+'<br>استمع إليها وكررها.';say(prompts[p].hint)}f.style.display='block'}
+function startMic(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){document.getElementById('speechSupport').textContent='التعرف على الكلام غير متاح في هذا المتصفح. جرّب Chrome أو استخدم الكتابة. قد يحتاج الميكروفون إلى اتصال آمن HTTPS.';return}let r=new SR();r.lang='en-US';r.interimResults=false;r.onresult=e=>{document.getElementById('spokenAnswer').value=e.results[0][0].transcript;checkAnswer()};r.onerror=()=>document.getElementById('speechSupport').textContent='تعذر استخدام الميكروفون. تحقق من إذن المتصفح.';r.start()}
+function listenAnswer(ok){let f=document.getElementById('listenFeedback');f.textContent=ok?'Correct! Tom goes to a café. ممتاز، فهمت الفكرة.':'Not quite. استمع مرة أخرى وابحث عن المكان الذي ذهب إليه Tom.';f.style.display='block'}
+function grammarAnswer(a){let f=document.getElementById('grammarFeedback');f.textContent=a==='am'?'Correct! I am a student. أحسنت.':'حاول مرة أخرى. مع الضمير I نستخدم am.';f.style.display='block'}
+const initial=[['hello','مرحباً','Greeting'],['please','من فضلك','Useful phrase'],['thank you','شكراً لك','Useful phrase'],['coffee','قهوة','At the café'],['water','ماء','At the café'],['small','صغير','Size'],['large','كبير','Size'],['help','مساعدة','Everyday']];
+let vocab=JSON.parse(localStorage.getItem('ej_vocab')||'null')||initial;
+function renderWords(){document.getElementById('words').innerHTML=vocab.map((w,i)=>`<div class="word"><span><b>${escapeHtml(w[0])}</b><br><small class="muted">${escapeHtml(w[1])}</small></span><span class="tag">${escapeHtml(w[2]||'My words')}</span></div>`).join('');document.getElementById('wordCount').textContent=vocab.length}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addWord(){let w=document.getElementById('newWord').value.trim(),m=document.getElementById('newMeaning').value.trim();if(!w||!m){alert('اكتب الكلمة ومعناها.');return}vocab.push([w,m,'From institute']);localStorage.setItem('ej_vocab',JSON.stringify(vocab));document.getElementById('newWord').value='';document.getElementById('newMeaning').value='';renderWords()}
+function saveLesson(){let data={title:document.getElementById('lessonTitle').value,words:document.getElementById('lessonWords').value};localStorage.setItem('ej_lesson',JSON.stringify(data));let x=document.getElementById('lessonSaved');x.textContent='تم حفظ الدرس على هذا الجهاز.';x.style.display='block'}
+function saveTutor(){let data={title:document.getElementById('tutorTitle').value,story:document.getElementById('tutorStory').value,questions:document.getElementById('tutorQuestions').value};localStorage.setItem('ej_tutor',JSON.stringify(data));let x=document.getElementById('tutorSaved');x.textContent='تم حفظ محتوى درس المدرّسة على هذا الجهاز.';x.style.display='block'}
+function incrementSession(){let n=+(localStorage.getItem('ej_sessions')||0)+1;localStorage.setItem('ej_sessions',n);updateStats()}
+function updateStats(){let n=+(localStorage.getItem('ej_sessions')||0);document.getElementById('sessionCount').textContent=n;document.getElementById('progressSessions').textContent=n;document.getElementById('progressBar').style.width=Math.min(n*10,100)+'%';document.getElementById('progressMessage').textContent=n?'تم تسجيل '+n+' مشاركة تدريبية. واصل التدريب مع تنويع إجاباتك.':'ابدأ أول تدريب لتسجيل تقدمك.'}
+renderWords();updateStats();
+const speechSupport=document.getElementById('speechSupport');if(!('SpeechRecognition'in window||'webkitSpeechRecognition'in window))speechSupport.textContent='ملاحظة: التعرف على الكلام يعتمد على دعم المتصفح. زر الاستماع يستخدم صوت النظام المتاح، وقد تختلف جودة الصوت باختلاف الجهاز.';
+</script>
+</body></html>
